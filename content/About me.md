@@ -1,12 +1,12 @@
 ---
 tags:
-  - publish
+  - publish/pinned
   - share
 cover: [[Aboutme_2.png]]
 aliases:
   - index
 created: 2026-05-05T16:21
-updated: 2026-10-20T22:13
+updated: 2026-11-27T12:52
 publish: true
 ---
 Welcome to My Website! Feel Free to Explore Around

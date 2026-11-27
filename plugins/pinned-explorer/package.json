@@ -1,0 +1,40 @@
+{
+  "name": "quartz-pinned-explorer",
+  "version": "0.1.0",
+  "description": "A Quartz v5 left-sidebar explorer that separates pinned notes (publish/pinned) and recent notes sorted by edit date.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./components": "./components/index.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./index.js",
+  "sideEffects": false,
+  "peerDependencies": {
+    "preact": ">=10.0.0"
+  },
+  "quartz": {
+    "name": "pinned-explorer",
+    "displayName": "Pinned Explorer",
+    "category": "component",
+    "version": "0.1.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "title": "Explorer",
+      "pinnedTag": "publish/pinned",
+      "pinnedTitle": "Pinned",
+      "recentTitle": "Recent"
+    },
+    "components": {
+      "PinnedExplorer": {
+        "displayName": "Pinned Explorer",
+        "defaultPosition": "left",
+        "defaultPriority": 50
+      }
+    }
+  }
+}

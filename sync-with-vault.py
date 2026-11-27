@@ -56,13 +56,18 @@ def find_in_vault(filename, vault_root):
     return None
 
 
+def is_publish_tag(tag):
+    normalized = tag.lstrip("#").strip()
+    return normalized == "publish" or normalized.startswith("publish/")
+
+
 def has_publish_tag(front_matter):
     # 1. Single-line tags: tags: [publish, crypto]
     single_line = re.search(r"^tags:\s*\[([^\]]*)\]", front_matter, re.MULTILINE)
     if single_line:
         tags_list = [tag.strip() for tag in single_line.group(1).split(",")]
         logging.debug(f"Single-line tags found: {tags_list}")
-        if "publish" in tags_list:
+        if any(is_publish_tag(tag) for tag in tags_list):
             return True
 
     # 2. Multi-line tags
@@ -74,7 +79,7 @@ def has_publish_tag(front_matter):
             line.strip()[2:].strip() for line in multi_line.group(1).splitlines()
         ]
         logging.debug(f"Multi-line tags found: {tags_list}")
-        if "publish" in tags_list:
+        if any(is_publish_tag(tag) for tag in tags_list):
             return True
 
     return False
