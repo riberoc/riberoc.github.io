@@ -1,9 +1,9 @@
 ---
 tags:
-  - math/ai
+  - math/linear-algebra/ai
   - publish
 created: 2026-05-05T16:46
-updated: 2026-06-15T13:07
+updated: 2026-10-24T19:04
 publish: true
 ---
 Below is a list of all the Kaggle competitions I have participated in:

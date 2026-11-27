@@ -1,9 +1,9 @@
 ---
 created: 2026-06-05T15:09
-updated: 2026-06-15T13:07
+updated: 2026-10-24T19:04
 tags:
   - publish
-  - math/ai
+  - math/linear-algebra/ai
 publish: true
 ---
 
