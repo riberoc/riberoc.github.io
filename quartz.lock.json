@@ -205,6 +205,12 @@
       "commit": "bd7b40f4ba0400a1001ef6f9063ca89ac21d216b",
       "installedAt": "2026-10-20T20:17:55.042Z"
     },
+    "quartz-pinned-explorer": {
+      "source": "github:riberoc/quartz-pinned-explorer",
+      "resolved": "https://github.com/riberoc/quartz-pinned-explorer.git",
+      "commit": "c38a0183bc7abacc97936c6e2f7a21fb59dc8a54",
+      "installedAt": "2026-11-27T12:18:31.717Z"
+    },
     "quartz-themes": {
       "source": {
         "name": "quartz-themes",

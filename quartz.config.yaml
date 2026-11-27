@@ -20,7 +20,6 @@ configuration:
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
-      # Kanagawa Lotus (light)
       lightMode:
         light: "#f2ecbc"
         lightgray: "#e7dba0"
@@ -31,7 +30,6 @@ configuration:
         tertiary: "#624c83"
         highlight: "#e4d794"
         textHighlight: "#b5cbd2"
-      # Kanagawa Wave (dark)
       darkMode:
         light: "#1f1f28"
         lightgray: "#2a2a37"
@@ -49,7 +47,7 @@ plugins:
       position: beforeBody
       priority: 10
   - source: github:quartz-community/created-modified-date
-    enabled: true 
+    enabled: true
     options:
       defaultDateType: modified
       priority:
@@ -164,7 +162,7 @@ plugins:
     layout:
       position: left
       priority: 50
-  - source: ./plugins/pinned-explorer
+  - source: github:riberoc/quartz-pinned-explorer
     enabled: true
     options:
       title: Explorer
@@ -227,7 +225,7 @@ plugins:
       position: beforeBody
       priority: 10
   - source: github:quartz-community/content-meta
-    enabled: false 
+    enabled: false
     layout:
       position: beforeBody
       priority: 20
@@ -274,7 +272,7 @@ plugins:
         GitHub: https://github.com/riberoc
         LinkedIn: https://www.linkedin.com/in/marcelo-ribero-cerro-7b56ba323/
   - source: github:quartz-community/recent-notes
-    enabled: false 
+    enabled: false
   - source: github:quartz-community/spacer
     enabled: true
     options: {}
